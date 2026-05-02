@@ -1,0 +1,20 @@
+{
+  "logo": { "source": "arch", "color": { "1": "magenta", "2": "bright_magenta" } },
+  "display": { "separator": " ▸ ", "color": { "keys": "magenta" } },
+  "modules": [
+    { "type": "title" },
+    "separator",
+    { "type": "os",       "key": " OS" },
+    { "type": "kernel",   "key": " KERNEL" },
+    { "type": "wm",       "key": " WM" },
+    { "type": "shell",    "key": " SHELL" },
+    { "type": "terminal", "key": " TERM" },
+    { "type": "cpu",      "key": "󰻠 CPU" },
+    { "type": "memory",   "key": "󰍛 RAM" },
+    { "type": "disk",     "key": "󰋊 DISK", "folders": "/" },
+    { "type": "uptime",   "key": "󰔟 UP" },
+    { "type": "packages", "key": "󰏖 PKGS" },
+    "separator",
+    { "type": "colors", "symbol": "block" }
+  ]
+}

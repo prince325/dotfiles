@@ -1,0 +1,29 @@
+window, .background {
+    background-color: alpha(#0d1220, 0.45);
+}
+
+headerbar, .titlebar {
+    background-color: alpha(#0d1220, 0.40);
+    border-bottom: 1px solid alpha(#4a6fa5, 0.3);
+}
+
+.sidebar {
+    background-color: alpha(#0a0c14, 0.35);
+}
+
+.view, iconview, treeview {
+    background-color: alpha(#0a0c14, 0.30);
+}
+
+row:selected, .view:selected {
+    background-color: alpha(#4a6fa5, 0.4);
+}
+
+menu, .menu, .context-menu {
+    background-color: alpha(#0d1220, 0.60);
+}
+
+popover, .popover {
+    background-color: alpha(#0d1220, 0.60);
+}
+
